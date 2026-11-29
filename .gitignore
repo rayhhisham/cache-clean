@@ -1,0 +1,48 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+build/
+dist/
+*.spec
+!build/*.spec
+venv/
+.venv/
+env/
+.python-version
+
+# ---- PyInstaller / packaging output ----
+# Keep source specs, ignore generated work folders and payloads
+build/work/
+build/*/work/
+payload.zip
+*_testinstall/
+
+# ---- Site / tools ----
+node_modules/
+.cache/
+.wrangler/
+.cloudflare/
+
+# ---- Editors / OS ----
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Secrets ----
+*.pfx
+*.p12
+*.pem
+*.key
+.env
+secrets.txt
+
+# ---- Large build artifacts (upload to Releases instead) ----
+*.exe
+*.msi
